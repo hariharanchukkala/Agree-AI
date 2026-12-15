@@ -1,0 +1,6 @@
+{
+  "name": "AgreeAI",
+  "description": "Mobile-first AI platform for Indians to create, review, translate into regional languages, and biometrically sign everyday agreements with Aadhaar eSign.",
+  "requestFramePermissions": ["CAMERA", "RECORD_AUDIO"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
